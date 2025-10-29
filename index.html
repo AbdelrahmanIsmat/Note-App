@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>Almdrasa Notes App</title>
+  </head>
+  <body>
+    <main class="App">
+      <header class="Header">
+        <button class="Burger">
+          <img
+            src="./images/Menu 1.svg"
+            alt="Menu Icon"
+            class="Burger-img"
+            id="burgerBtn"
+          />
+        </button>
+        <h1 class="Header__Title">Almdrasa-Notes</h1>
+        <div class="Search-wrapper">
+          <input
+            type="checkbox"
+            id="searchToggle"
+            class="Search-toggle"
+            hidden
+          />
+          <label for="searchToggle" class="Search-icon">
+            <img
+              src="./images/Frame.svg"
+              alt="Search Icon"
+              class="SearchIcon-img"
+              id="SearchIconBtn"
+            />
+          </label>
+        </div>
+        <div class="Search">
+          <img class="Search__img" src="./images/Frame.svg" alt="Search icon" />
+          <input type="text" class="Search__Input" placeholder="Search" />
+        </div>
+        <nav class="Menu" id="menu">
+          <button class="Menu__close" id="closeBtn">
+            <img
+              src="./images/Vector (1).svg"
+              alt="Menu Icon"
+              class="Burger-img"
+              id="burgerBtn"
+            />
+          </button>
+          <button class="Menu__item Menu--isSelected note-item">Notes</button>
+          <button class="Menu__item addnote-item">Add Notes</button>
+        </nav>
+      </header>
+      <section class="AddNote hidden">
+        <h2 class="AddNote__title">Add Note</h2>
+        <form class="AddNote__form">
+          <div class="AddNote__field">
+            <label for="title" class="AddNote__label">Title*</label>
+            <input id="title" type="text" class="AddNote__input" />
+          </div>
+          <div class="AddNote__field">
+            <label for="author" class="AddNote__label">Author*</label>
+            <input id="author" type="text" class="AddNote__input" />
+          </div>
+          <div class="AddNote__field">
+            <label for="Yournote" class="AddNote__label">Your Note*</label>
+            <textarea
+              id="Yournote"
+              class="AddNote__input AddNote__Yournote"
+            ></textarea>
+          </div>
+          <div class="AddNote__buttons">
+            <button type="submit" class="AddNote__button submit-b">Add</button>
+            <label class="AddNote__button">
+              <input type="checkbox" id="pinned" />
+              <span>Add pinned note</span>
+            </label>
+          </div>
+        </form>
+      </section>
+      <section class="Archive">
+        <button class="Archive__toggle">
+          <img
+            class="Archive__arrow"
+            src="./images/Icon color.svg"
+            alt="toggle arrow"
+          />
+        </button>
+        <div class="Archive__content">
+          <h2 class="Archive__title">PINNED</h2>
+        </div>
+        <div class="note">
+          <h2 class="note__title">Notes</h2>
+        </div>
+      </section>
+      <section class="note__details hidden"></section>
+    </main>
+    <script src="./index.js" type="module"></script>
+  </body>
+</html>

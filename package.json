@@ -1,0 +1,19 @@
+{
+  "name": "note-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "build":"vite bulid"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "-": "^0.0.1"
+  },
+  "devDependencies": {
+    "sass": "^1.93.2",
+    "vite": "^7.1.11"
+  }
+}
